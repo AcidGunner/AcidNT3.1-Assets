@@ -19,6 +19,7 @@ Here are the assets I made, or heavily changed. Feel free to use them, but credi
 			- [Kiddie Pool/Rainy Puddle](MIDIs/Minesweeper%20Plus/2K%20Edition/Minesweeper%20Plus%202K%20Edition%20-%20Soukaitei%20Map%20\(CD\).mid)
 			- [Stage Clear 1](MIDIs/Minesweeper%20Plus/2K%20Edition/Minesweeper%20Plus%202K%20Edition%20-%20Soukaitei%20Win%20\(CD\).mid)
 		- ### PS3Sweeper+ (formerly known as Minesweeper Plus: PS3 Edition)
+			- [Rough Sailing](MIDIs/Minesweeper%20Plus/PS3SweeperPlus/Rough%20Sailing.mid)
 			- [Sweeping Warrior](MIDIs/Minesweeper%20Plus/PS3%20Edition/Minesweeper%20Plus%20PS3%20-%20Sweeping%20Warrior.mid)
 		- ### Ripped From (but partially not the drums :P)
 			- [Minesweeper Plus - Final Boss 9](MIDIs/Minesweeper%20Plus/Ripped%From/Minesweeper%20Plus%20-%20Final%20Boss%209.mid)
