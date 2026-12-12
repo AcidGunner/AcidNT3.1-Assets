@@ -1,13 +1,13 @@
 PLEASE READ ME BEFORE DOING ANYTHING ELSE!!!
 
 This is the documentation to Minesweeper Plus Soundfont.
-The Soundfont version is [v0.6]!!!
+The Soundfont version is [v0.61]!!!
 
 For now contains only samples from:
 
 [EPISODE 1]
 Soukaitei (BGM Style 1/Stage Clear 1/[Kiddie Pool/Rainy Puddle] included)
-Crunching Numbers (BGM Style 2/Stage Clear 2/[Small Pond/Blue Lagoon] included) [PARTIALLY]
+Crunching Numbers (BGM Style 2/Stage Clear 2/[Small Pond/Blue Lagoon] included)
 Mines Ahoy (BGM Style 3/Stage Clear 3/[Lazy River/Great Lake] included)
 Für Elise or idk, possible instruments found I guess.
 Final Boss 9 (BGM Style 9/Stage Clear 9 included)
@@ -78,6 +78,7 @@ Boss 9 Orch Hit
 FÜR ELISE:
 
 Custodian Piano (Found out by Apex)
+Fur Elise String (Found out by TOCHARA)
 
 
 FINAL BOSS 9:
